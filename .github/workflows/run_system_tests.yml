@@ -22,6 +22,19 @@ jobs:
     steps:
       - name: Check out repo
         uses: actions/checkout@v4
+      # The shared self-hosted image only provides the Python versions that main
+      # tests, so install the versions this branch's tox envlist needs. The last
+      # version listed becomes the default python used by Poetry.
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: |
+            3.9
+            3.10
+            3.12
+            3.13
+            3.11
+          architecture: ${{ matrix.configuration == 'py32' && 'x86' || 'x64' }}
       - name: Copy and rename .env.simulation to .env
         run: cp examples/.env.simulation .env
 
