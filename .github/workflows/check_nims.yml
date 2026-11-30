@@ -11,7 +11,7 @@ env:
 jobs:
   check_nims:
     name: Check NIMS
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
     defaults:
       run:
         # Set the working-directory for all steps in this job.
