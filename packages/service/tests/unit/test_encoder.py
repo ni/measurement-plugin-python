@@ -200,7 +200,10 @@ def test___big_message___serialize_parameters___returns_serialized_data() -> Non
     )
 
     message = BigMessage.FromString(serialized_data)
-    assert message.ListFields() == pytest.approx(expected_message.ListFields())
+    assert message.ListFields() == [
+        (field_descriptor, pytest.approx(value))
+        for field_descriptor, value in expected_message.ListFields()
+    ]
 
 
 @pytest.mark.parametrize(
