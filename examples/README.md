@@ -1,7 +1,7 @@
 
 ## Example Measurements
 
-These are example measurements for use with InstrumentStudio 2026 Q1 or later.
+These are example measurements for use with InstrumentStudio 2027 Q1 or later.
 The examples require [Python 3.11 or later](https://www.python.org/downloads/release/python-3110/).
 
 For best results, use the example measurements corresponding to the version of InstrumentStudio
@@ -10,6 +10,7 @@ versions of InstrumentStudio.
 
 | InstrumentStudio Version | Release | Download |
 | ------------------------ | -------- | ------- |
+| 2027 Q1                  | [3.2.0](https://github.com/ni/measurement-plugin-python/releases/tag/3.2.0) | [measurement-plugin-python-examples-3.2.0.zip](https://github.com/ni/measurement-plugin-python/releases/download/3.2.0/measurement-plugin-python-examples-3.2.0.zip) |
 | 2026 Q1                  | [3.1.0](https://github.com/ni/measurement-plugin-python/releases/tag/3.1.0) | [measurement-plugin-python-examples-3.1.0.zip](https://github.com/ni/measurement-plugin-python/releases/download/3.1.0/measurement-plugin-python-examples-3.1.0.zip) |
 | 2025 Q4                  | [3.0.1](https://github.com/ni/measurement-plugin-python/releases/tag/3.0.1) | [measurement-plugin-python-examples-3.0.1.zip](https://github.com/ni/measurement-plugin-python/releases/download/3.0.1/measurement-plugin-python-examples-3.0.1.zip) |
 | 2025 Q3                  | [2.3.1](https://github.com/ni/measurement-plugin-python/releases/tag/2.3.1) | [measurement-plugin-python-examples-2.3.1.zip](https://github.com/ni/measurement-plugin-python/releases/download/2.3.1/measurement-plugin-python-examples-2.3.1.zip) |
